@@ -1,0 +1,16 @@
+{
+  "name": "Futbotão 2026 Ultimate",
+  "short_name": "Futbotão",
+  "start_url": "futbotao_ultimate_v3_completo (3).html",
+  "display": "standalone",
+  "background_color": "#02042d",
+  "theme_color": "#00ffcc",
+  "orientation": "landscape",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/53/53283.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
